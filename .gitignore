@@ -1,0 +1,30 @@
+# system
+.DS_Store
+Thumbs.db
+
+# IDEs / editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.vscode*
+
+# DBeaver / DB tools
+.dbeaver/
+workspace6/
+.metadata/
+
+# Python / environments (اگر پروژه پایتون هم باشه)
+.venv/
+env/
+__pycache__/
+*.pyc
+
+# OS files
+*.log
+
+# credentials
+*.env
+*.key
+*.pem
+*.crt
